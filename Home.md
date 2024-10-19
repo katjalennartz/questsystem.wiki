@@ -5,7 +5,7 @@ Stelle als erstes alles im ACP ein.
 ![einstellungen im acp](https://github.com/katjalennartz/questsystem/blob/main/settings_acp.png?raw=true)
 
 ### 2. Quest Konfigurieren. 
-admin/index.php?module=config-questsystem  
+admin/index.php?module=rpgstuff-questsystem  
 Hier kannst du verschiedene Questtypen anlegen und Quests erstellen, sowie alles verwalten. Das heißt du kannst hier vorhandene Quests und Questtypen auch editieren.
 Des weiteren findest du im Reiter 'Quest Verwaltung' eine Übersicht der Questtypen, ihren Quests und auch welcher User gerade welches Quest zugeteilt hast. Du kannst hier auch Quests freischalten oder Usern zuteilen.  
   

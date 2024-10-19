@@ -11,3 +11,7 @@ Des weiteren findest du im Reiter 'Quest Verwaltung' eine Übersicht der Questty
   
 1. Erstelle einen Questtypen und tätige die Einstellungen
 2. Erstelle Quests und ordne sie einem Questtypen zu.
+
+### 3. Übersichtsseite
+/misc.php?action=questsystem   
+Darüber erreichst du und deine User die Übersichtsseite. Hier können Quests gezogen oder auch zurückgegeben werden, man kann seine aktuellen, aber auch seine erledigten Quests ansehen. Gibt es eine Frist für die Quests, sieht man diese dort. 

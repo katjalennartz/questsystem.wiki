@@ -1,5 +1,5 @@
-# Hier findest du einige Beispiele
-## Simple Quests - für alle User.  
+## Beispiele
+### Simple Quests - für alle User.  
 Das hier sind die Einstellunnge für ein ganz simples Questsystem. User können hier einfach zufällig ein Quest ziehen und es in einem Post beenden. Es gibt keinerlei Einschränküngen. 
 
 * Name: Userquest

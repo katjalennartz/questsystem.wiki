@@ -6,7 +6,7 @@ Das RPG Modul von Lara muss installiert sein.
 ## To Do - Erste Schritte
 ### 1. Einstellungen im ACP Tätigen. 
 Stelle als erstes alles im ACP ein. 
-![einstellungen im acp](https://github.com/katjalennartz/questsystem/blob/main/settings_acp.png?raw=true)
+![einstellungen im acp](https://github.com/katjalennartz/questsystem/blob/main/acp_settings.png)
 
 ### 2. Quest Konfigurieren. 
 admin/index.php?module=rpgstuff-questsystem  

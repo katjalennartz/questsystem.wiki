@@ -1,4 +1,8 @@
 # Questsystem
+## **Wichtig** 
+Das RPG Modul von Lara muss installiert sein.  
+[Zum Download](https://github.com/little-evil-genius/rpgstuff_modul)  
+
 ## To Do - Erste Schritte
 ### 1. Einstellungen im ACP Tätigen. 
 Stelle als erstes alles im ACP ein. 

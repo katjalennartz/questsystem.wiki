@@ -3,6 +3,23 @@
 Das RPG Modul von Lara muss installiert sein.  
 [Zum Download](https://github.com/little-evil-genius/rpgstuff_modul)  
 
+## Allgemein
+Dieses Plugin ist relativ umfangreich und es lassen sich damit sowohl kleine Sachen, als auch größere Sachen für Quests/Aufgaben konfigurieren. Es können unterschiedliche Questtypen angelegt werden und hier die verschiedensten Dinge eingestellt werden. 
+
+### Übersicht
+* Es können Gruppen- oder Einzelquests erstellt werden
+* Es kann eingestellt werden ob User Quests einreichen können
+* Quests können entweder mit einer Szene oder einem Post erledigt werden
+* Begrenzung auf bestimmte Usergruppen/Profilfeld/Steckbrieffeld 
+* Optional können Punkte vergeben werden
+* Quests können zufällig gezogen oder von einem Admin zugeteilt werden
+
+### Beispiele
+* Anfangssatz für einen Post
+* Gruppenquest der mit einer ganzen Szene erledigt werden muss (finde den Schatz... oder whatever :) ) 
+* Kleine Ideen für Posts (du hast deinen Schlüssel vergessen... ) 
+
+
 ## To Do - Erste Schritte
 ### 1. Einstellungen im ACP Tätigen. 
 Stelle als erstes alles im ACP ein. 
